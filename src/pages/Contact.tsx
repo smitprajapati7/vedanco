@@ -54,19 +54,19 @@ const Contact = () => {
     {
       icon: Mail,
       title: "Email",
-      value: "info@vedanco.com",
-      link: "mailto:info@vedanco.com",
+      value: " vedanco.official@gmail.com",
+      link: "mailto: vedanco.official@gmail.com",
     },
     {
       icon: MapPin,
       title: "Locations",
-      value: "Gandhinagar, Mumbai, Dubai (Expanding Soon)",
+      value: " Gandhinagar, Gujarat, India",
       link: null,
     },
     {
       icon: Phone,
       title: "Support",
-      value: "+91 XXXXX XXXXX",
+      value: "+91 63530 97642",
       link: null,
     },
   ];

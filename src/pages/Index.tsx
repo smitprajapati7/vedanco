@@ -12,25 +12,25 @@ const Index = () => {
       icon: Globe2,
       title: "Import & Export",
       description: "Trade in metals, construction materials, raw goods, and lifestyle products. Global shipping and compliance handled by our logistics network.",
-      emoji: "🌍",
+      emoji: "",
     },
     {
       icon: Cpu,
       title: "IT & Artificial Intelligence",
       description: "Custom software, web, and app development. AI automation for business efficiency.",
-      emoji: "💻",
+      emoji: "",
     },
     {
       icon: Truck,
       title: "Logistics & Supply Chain",
       description: "Domestic and international shipping solutions. Smart tracking, warehouse management, and partner logistics setup.",
-      emoji: "🚚",
+      emoji: "",
     },
     {
       icon: Home,
       title: "Interior Design & E-commerce",
       description: "Modern interior design solutions and e-commerce marketplace. Platform for furniture, décor, and teakwood products.",
-      emoji: "🏠",
+      emoji: "",
     },
   ];
 

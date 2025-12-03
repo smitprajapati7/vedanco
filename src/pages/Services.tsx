@@ -9,7 +9,7 @@ const Services = () => {
   const divisions = [
     {
       icon: Globe2,
-      emoji: "🌍",
+      emoji: "",
       title: "Import & Export Division",
       description:
         "Trade in metals, construction materials, raw goods, and lifestyle products. Global shipping and compliance handled by our logistics network.",
@@ -22,7 +22,7 @@ const Services = () => {
     },
     {
       icon: Cpu,
-      emoji: "💻",
+      emoji: "",
       title: "IT & AI Solutions",
       description:
         "Custom software, web, and app development. AI automation for business efficiency.",
@@ -35,7 +35,7 @@ const Services = () => {
     },
     {
       icon: Truck,
-      emoji: "🚚",
+      emoji: "",
       title: "Logistics & Supply Chain",
       description:
         "Domestic and international shipping solutions. Smart tracking, warehouse management, and partner logistics setup.",
@@ -48,7 +48,7 @@ const Services = () => {
     },
     {
       icon: Home,
-      emoji: "🏠",
+      emoji: "",
       title: "Interior Design & E-commerce",
       description:
         "Modern interior design solutions and e-commerce marketplace. Platform for furniture, décor, and teakwood products.",

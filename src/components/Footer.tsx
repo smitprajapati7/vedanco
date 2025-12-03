@@ -30,7 +30,7 @@ const Footer = () => {
               </li>
               <li>
                 <Link to="/products" className="text-sm text-muted-foreground hover:text-primary transition-colors">
-                  Products
+                  {/* Products */}
                 </Link>
               </li>
               <li>
@@ -47,16 +47,7 @@ const Footer = () => {
           </div>
 
           {/* Products */}
-          <div className="space-y-4">
-            <h4 className="font-semibold text-foreground">Product Categories</h4>
-            <ul className="space-y-2 text-sm text-muted-foreground">
-              <li>Handmade & Khadi</li>
-              <li>Organic Honey & Ghee</li>
-              <li>Ayurvedic & Wellness</li>
-              <li>Pickles & Spices</li>
-            </ul>
-          </div>
-
+          
           {/* Contact */}
           <div className="space-y-4">
             <h4 className="font-semibold text-foreground">Contact</h4>
@@ -64,15 +55,15 @@ const Footer = () => {
               <div className="flex items-start gap-2">
                 <Mail className="w-4 h-4 text-primary mt-0.5 flex-shrink-0" />
                 <a
-                  href="mailto:info@vedanco.com"
+                  href="mailto: vedanco.official@gmail.com"
                   className="text-sm text-muted-foreground hover:text-primary transition-colors"
                 >
-                  info@vedanco.com
+                   vedanco.official@gmail.com
                 </a>
               </div>
               <div className="flex items-start gap-2">
                 <Phone className="w-4 h-4 text-primary mt-0.5 flex-shrink-0" />
-                <a href="tel:+919913969874" className="text-sm text-muted-foreground hover:text-primary transition-colors">+91 99139 69874</a>
+                <a href="tel:+919913969874" className="text-sm text-muted-foreground hover:text-primary transition-colors">+91 63530 97642</a>
               </div>
               <div className="flex items-start gap-2">
                 <MapPin className="w-4 h-4 text-primary mt-0.5 flex-shrink-0" />
