@@ -10,7 +10,7 @@ const Services = () => {
   const divisions = [
     {
       icon: Laptop,
-      title: "IT & Software Solutions",
+      title: "Vedanco IT & Software Solutions",
       description:
         "Providing seamless travel solutions with curated tour packages, comfortable transportation, and personalized travel planning. We ensure safe, enjoyable, and hassle-free journeys for individuals and groups.",
       features: [
@@ -23,7 +23,7 @@ const Services = () => {
     },
     {
       icon: Megaphone,
-      title: "Marketing & Influencer Hub",
+      title: "Vedanco Marketing & Influencer Hub",
       description:
         "Connecting brands with the right audience through strategic marketing, creative campaigns, and powerful influencer partnerships. We help businesses grow their visibility, engagement, and digital impact.",
       features: [
@@ -36,7 +36,7 @@ const Services = () => {
     },
     {
       icon: Plane,
-      title: "Tours & Travels",
+      title: "Vedanco Tours & Travels",
       description:
         "Trade in metals, construction materials, raw goods, and lifestyle products. Global shipping and compliance handled by our logistics network.",
       features: [
@@ -61,7 +61,7 @@ const Services = () => {
     },
     {
       icon: IdCard,
-      title: "Visa Consulting",
+      title: "Vedanco Visa Consulting",
       description:
         "Providing expert guidance for hassle-free visa processing, documentation, and travel approvals. We help individuals and businesses navigate global immigration requirements with clarity and confidence.",
       features: [
@@ -74,7 +74,7 @@ const Services = () => {
     },
     {
       icon: Building,
-      title: "Interior & Architecture",
+      title: "Vedanco Interior & Architecture",
       description:
         "Modern, functional ane aesthetic designs sathe residential ane commercial spaces ne transform kariye chhiye. Planning thi lai ne execution sudhi, ame complete design solutions aapiye chhiye.",
       features: [
@@ -87,7 +87,7 @@ const Services = () => {
     },
     {
       icon: Wallet,
-      title: "Finance & Lending",
+      title: "Vedanco Finance & Lending",
       description:
         "Providing trusted financial solutions, easy lending options, ane secure money management services. Ame individuals ane businesses ne smart, transparent ane growth-focused financial support aapiye chhiye.",
       features: [
@@ -100,7 +100,7 @@ const Services = () => {
     },
     {
       icon: House,
-      title: "Realty",
+      title: "Vedanco Realty",
       description:
         "Delivering trusted real estate solutions with transparent deals, premium properties, ane end-to-end guidance. Ame residential, commercial ane investment properties ma clients ne safe, smooth ane profitable experience aapiye chhiye.",
       features: [
@@ -113,7 +113,7 @@ const Services = () => {
     },
     {
       icon: Bot,
-      title: "AI Automation",
+      title: "Vedanco AI Automation",
       description:
         "Transforming business operations with smart AI-driven automation solutions. Ame repetitive tasks, workflows ane decision-making processes ne automate kari productivity, accuracy ane speed badhariye chhiye.",
       features: [
@@ -126,7 +126,7 @@ const Services = () => {
     },
     {
       icon: Ship,
-      title: "Shipping & Export (Upcoming)",
+      title: "Vedanco Shipping & Export (Upcoming)",
       description:
         "Expanding into global shipping and export services with reliable logistics, quality packaging, ane transparent documentation. Jaldi j, ame businesses ne international markets sudhi surakshit ane timely delivery support aapi-shu.",
       features: [
@@ -139,7 +139,7 @@ const Services = () => {
     },
     {
       icon: LineChart,
-      title: "Business Consulting",
+      title: "Vedanco Business Consulting",
       description:
         "Modern interior design solutions and e-commerce marketplace. Platform for furniture, décor, and teakwood products.",
       features: [
