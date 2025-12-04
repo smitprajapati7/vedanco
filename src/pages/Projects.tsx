@@ -9,9 +9,9 @@ const Projects = () => {
   const highlights = [
     {
       icon: Package,
-      title: "Export Shipments",
-      count: "500+",
-      description: "Successful international shipments across 6+ countries",
+      title: "AI Automation",
+      count: "50+",
+      description: "Streamlined business processes powered by smart AI solutions for faster, efficient, and error-free operations.",
     },
     {
       icon: Building2,
@@ -36,8 +36,8 @@ const Projects = () => {
   const testimonials = [
     {
       name: "Rajesh Kumar",
-      company: "Global Imports Ltd.",
-      text: "Vedanco's export division has been instrumental in helping us source quality Indian products. Their attention to compliance and quality control is exceptional.",
+      company: "Global Logistics Ltd.",
+      text: "Vedanco's logistics team ensures our shipments arrive on time and in perfect condition. Their coordination, tracking support, and reliability make global delivery stress-free for us.",
     },
     {
       name: "Priya Shah",

@@ -1,16 +1,42 @@
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Link } from "react-router-dom";
-import { Globe2, Home, Cpu, Truck, Users, CheckCircle2 } from "lucide-react";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
+import { Globe2,Home, Cpu, Truck, Users, CheckCircle2, Laptop, Megaphone, Plane, PlaneTakeoff, Stamp, IdCard, House,
+  Building, Wallet, Coins, Banknote, Bot, Ship, BarChart3, Presentation, LineChart, HeartHandshake, HandHelping, TreeDeciduous } from "lucide-react";
 
 const Services = () => {
   const divisions = [
     {
-      icon: Globe2,
-      emoji: "",
-      title: "Import & Export Division",
+      icon: Laptop,
+      title: "IT & Software Solutions",
+      description:
+        "Providing seamless travel solutions with curated tour packages, comfortable transportation, and personalized travel planning. We ensure safe, enjoyable, and hassle-free journeys for individuals and groups.",
+      features: [
+        "Domestic & international tour packages",
+        "Flight, hotel & travel bookings",
+        "Customized itinerary planning",
+        "Group tours & corporate travel",
+        "24/7 travel assistance & support"
+      ],
+    },
+    {
+      icon: Megaphone,
+      title: "Marketing & Influencer Hub",
+      description:
+        "Connecting brands with the right audience through strategic marketing, creative campaigns, and powerful influencer partnerships. We help businesses grow their visibility, engagement, and digital impact.",
+      features: [
+        "Brand marketing & growth strategy",
+        "Influencer collaboration & campaign management",
+        "Social media marketing & content planning",
+        "Digital advertising & audience targeting",
+        "Performance tracking & analytics",
+      ],
+    },
+    {
+      icon: Plane,
+      title: "Tours & Travels",
       description:
         "Trade in metals, construction materials, raw goods, and lifestyle products. Global shipping and compliance handled by our logistics network.",
       features: [
@@ -21,35 +47,99 @@ const Services = () => {
       ],
     },
     {
-      icon: Cpu,
-      emoji: "",
-      title: "IT & AI Solutions",
+      icon: PlaneTakeoff,
+      title: "Vedanco Air",
       description:
-        "Custom software, web, and app development. AI automation for business efficiency.",
+        "Delivering fast, efficient, and secure air logistics solutions for businesses and individuals. We ensure reliable cargo movement, premium courier services, and seamless air travel support through our trusted aviation network.",
       features: [
-        "Custom software development",
-        "Web & mobile app solutions",
-        "AI automation systems",
-        "Business efficiency tools",
+        "Domestic & international air cargo services",
+        "Express courier & priority shipment",
+        "Aviation logistics & handling support",
+        "Safe, fast & secure air transportation",
+        "nd-to-end tracking & delivery management"
       ],
     },
     {
-      icon: Truck,
-      emoji: "",
-      title: "Logistics & Supply Chain",
+      icon: IdCard,
+      title: "Visa Consulting",
       description:
-        "Domestic and international shipping solutions. Smart tracking, warehouse management, and partner logistics setup.",
+        "Providing expert guidance for hassle-free visa processing, documentation, and travel approvals. We help individuals and businesses navigate global immigration requirements with clarity and confidence.",
       features: [
-        "Domestic & international shipping",
-        "Smart tracking systems",
-        "Warehouse management",
-        "Partner logistics setup",
+        "Tourist, student & work visa assistance",
+        "Complete documentation & application support",
+        "Interview preparation & guidance",
+        "Business & corporate visa solutions",
+        "Up-to-date compliance & immigration advisory",
       ],
     },
     {
-      icon: Home,
-      emoji: "",
-      title: "Interior Design & E-commerce",
+      icon: Building,
+      title: "Interior & Architecture",
+      description:
+        "Modern, functional ane aesthetic designs sathe residential ane commercial spaces ne transform kariye chhiye. Planning thi lai ne execution sudhi, ame complete design solutions aapiye chhiye.",
+      features: [
+        "Interior design & space planning",
+        "Residential & commercial architecture",
+        "3D visualization & concept design",
+        "Modular furniture & custom fittings",
+        "Project management & on-site supervision",
+      ],
+    },
+    {
+      icon: Wallet,
+      title: "Finance & Lending",
+      description:
+        "Providing trusted financial solutions, easy lending options, ane secure money management services. Ame individuals ane businesses ne smart, transparent ane growth-focused financial support aapiye chhiye.",
+      features: [
+        "Personal & business loan solutions",
+        "Financial planning & advisory",
+        "Credit evaluation & documentation",
+        "Investment guidance & wealth management",
+        "Fast processing & transparent approval system",
+      ],
+    },
+    {
+      icon: House,
+      title: "Realty",
+      description:
+        "Delivering trusted real estate solutions with transparent deals, premium properties, ane end-to-end guidance. Ame residential, commercial ane investment properties ma clients ne safe, smooth ane profitable experience aapiye chhiye.",
+      features: [
+        "Residential & commercial property sales",
+        "Property buying, selling & leasing support",
+        "Real estate investment consulting",
+        "Project development & site evaluation",
+        "Legal documentation & transparent guidance",
+      ],
+    },
+    {
+      icon: Bot,
+      title: "AI Automation",
+      description:
+        "Transforming business operations with smart AI-driven automation solutions. Ame repetitive tasks, workflows ane decision-making processes ne automate kari productivity, accuracy ane speed badhariye chhiye.",
+      features: [
+        "Business process automation (BPA)",
+        "AI chatbots & virtual assistants",
+        "Workflow optimization & auto-systems",
+        "Data analysis & intelligent reporting",
+        "Custom AI tools for business growth",
+      ],
+    },
+    {
+      icon: Ship,
+      title: "Shipping & Export (Upcoming)",
+      description:
+        "Expanding into global shipping and export services with reliable logistics, quality packaging, ane transparent documentation. Jaldi j, ame businesses ne international markets sudhi surakshit ane timely delivery support aapi-shu.",
+      features: [
+        "International shipping & freight support",
+        "Export documentation & compliance",
+        "Secure packaging & cargo handling",
+        "Global trade assistance (upcoming)",
+        "End-to-end logistics solutions (coming soon)",
+      ],
+    },
+    {
+      icon: LineChart,
+      title: "Business Consulting",
       description:
         "Modern interior design solutions and e-commerce marketplace. Platform for furniture, décor, and teakwood products.",
       features: [
@@ -59,7 +149,35 @@ const Services = () => {
         "Teakwood products",
       ],
     },
+    {
+      icon: Truck,
+      title: "Vedanco Logistics",
+      description:
+        "Delivering reliable, efficient, and end-to-end logistics solutions for the smooth movement of goods across regions. We provide fast, safe, and transparent services across transportation, warehousing, and supply chain management.",
+      features: [
+        "Domestic and international cargo movement",
+        "Transport, delivery, and fleet management",
+        "Warehousing and inventory handling",
+        "Supply chain planning and coordination",
+        "Real-time tracking and secure delivery",
+      ],
+    },
+    {
+      icon: TreeDeciduous,
+      emoji: "",
+      title: "Vedanco Foundation",
+      description:
+        "Committed to social impact, community development, and human welfare initiatives. Vedanco Foundation works towards creating positive change through education, healthcare, and empowerment programs for a sustainable future.",
+      features: [
+        "Education support & skill development programs",
+        "Healthcare camps & medical assistance",
+        "Women & youth empowerment initiatives",
+        "Community welfare & social awareness drives",
+        "Sustainable development & charitable activities",
+      ],
+    },
   ];
+  
 
   return (
     <div className="min-h-screen bg-background">

@@ -10,8 +10,8 @@ const Index = () => {
   const divisions = [
     {
       icon: Globe2,
-      title: "Import & Export",
-      description: "Trade in metals, construction materials, raw goods, and lifestyle products. Global shipping and compliance handled by our logistics network.",
+      title: "Marketing & Influencer Hub",
+      description: "Helping brands grow through targeted digital marketing, creative campaigns, and powerful influencer collaborations.",
       emoji: "",
     },
     {
@@ -75,7 +75,7 @@ const Index = () => {
         <div className="container mx-auto px-4 py-20 md:py-32 relative z-10">
           <div className="max-w-4xl mx-auto text-center animate-fade-in">
             <h1 className="mb-8 leading-tight text-primary">
-              Empowering Global Growth Across Industries — Import, IT, Logistics, Interiors & Beyond
+              Welcome to Vedanco
             </h1>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button asChild size="xl" variant="hero">
@@ -91,7 +91,7 @@ const Index = () => {
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center">
             <p className="text-lg md:text-xl text-muted-foreground leading-relaxed mb-8">
-              Vedanco is a multi-domain Indian enterprise driving innovation across import-export, interior design, IT & AI, logistics, and e-commerce. We work with visionary partners across India and globally to create value, scale, and sustainability.
+              Vedanco is a multi-domain Indian enterprise driving innovation across interior design, IT & AI, logistics, and e-commerce. We work with visionary partners across India and globally to create value, scale, and sustainability.
             </p>
           </div>
         </div>

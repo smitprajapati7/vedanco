@@ -42,7 +42,7 @@ const About = () => {
                 <h2 className="mb-6">Our Story</h2>
                 <div className="space-y-4 text-muted-foreground leading-relaxed">
                   <p>
-                    Vedanco was founded with a bold vision — to connect industries, technologies, and opportunities. We operate in multiple verticals, including import-export, logistics, IT, AI, and interior product e-commerce.
+                    Vedanco was founded with a bold vision — to connect industries, technologies, and opportunities. We operate in multiple verticals, including , logistics, IT, AI, and interior product e-commerce.
                   </p>
                   <p>
                     Our mission is to create an ecosystem where innovation meets execution — helping partners scale globally while maintaining sustainable profits.

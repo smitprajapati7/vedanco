@@ -15,7 +15,7 @@ const Footer = () => {
               className="h-14 w-auto"
             />
             <p className="text-sm text-muted-foreground">
-              Premium Indian handmade and organic products for export worldwide.
+              Trusted multi-industry solutions for a smarter, faster, and connected future.
             </p>
           </div>
 
@@ -35,7 +35,7 @@ const Footer = () => {
               </li>
               <li>
                 <Link to="/how-it-works" className="text-sm text-muted-foreground hover:text-primary transition-colors">
-                  How It Works
+                  {/* How It Works */}
                 </Link>
               </li>
               <li>
